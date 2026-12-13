@@ -1,0 +1,18 @@
+{
+  "name": "کسان اے آئی — فصلوں کا ڈاکٹر",
+  "short_name": "کسان اے آئی",
+  "description": "پاکستانی کسانوں کے لیے فصلوں کی بیماری کی تشخیص اور اردو علاج",
+  "start_url": "/",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "ur",
+  "background_color": "#F7F9F5",
+  "theme_color": "#1B5E20",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='40' fill='%231B5E20'/%3E%3Cpath d='M96 36c-30 22-44 52-44 82 0 22 18 38 44 38s44-16 44-38c0-30-14-60-44-82z' fill='%23A5D6A7'/%3E%3Cpath d='M96 58v92M96 92l22-16M96 116l-22-16' stroke='%231B5E20' stroke-width='8' stroke-linecap='round'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}
